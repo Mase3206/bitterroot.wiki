@@ -8,7 +8,7 @@ Bitterroot is very good at defining hyper-specific research in a relatively low 
 
 This identifier is specifically for the paper "Vowel Harmony and Disharmony in Tuvan and Tofa" by K. David Harrison, a linguistics conference paper from 1999. There are a few components of this number, and we'll go through each part in detail, as well as detailing what features this identifier features in comparison to the Dewey and Library of Congress approaches.
 
-## 0.1.1 Domains
+## 0.1.1 Domains and Subdomains
 
 The first two letters of the call number is the [domain](https://github.com/Mase3206/bitterroot/wiki/Domain) which signifies the general research area of the work - in this case we have **LN**, which is for works of Linguistics or Language. Domains can also have [subdomains](https://github.com/Mase3206/bitterroot/wiki/Subdomain), particularly when the nature of the domain varies greatly depending on geographic area or changes in a gradient fashion. Subdomains are commonly featured in fields like Anthropology (**AT**), Literature (**LT**), Language/Linguistics (**LN**), and Music (**MU**). In our example, **/TU** denotes "Turkic", thus works prefixed with **LN/TU** will highlight **Turkic Languages**.
 
@@ -20,3 +20,14 @@ In Dewey, this is also done in, at minimum, 5 characters. However, it's of note 
 
 It's also worth mentioning that languages with small speaker counts tend to require a much larger amount of specificity in order to be reached within Dewey, and large families outside of Europe will also tend to require more than 5 characters worth of specificity in order to be described. Some of these include Siouan languages (497.52...) Kwa Languages (496.337...) Kartvelian Languages (499.968...).
 
+Overall, this approach is disorganized and doesn't reflect the research done on these languages nor does it give fair representation of language families.
+
+> LCC: **PL21-PL396**
+
+In Library of Congress Classification, this is done in 4-5 characters, depending on the language. "P" denotes language, and "PL" denotes languages of Asia, Africa, and Oceania. This does mean that LCC suffers a similar specificity issue to Dewey, but this is not as consequential for length, as most LCC call numbers tend not to exceed 6 characters. These numbers are typically grouped together as well, eliminating that issue which Dewey carried.
+
+This is overall not a bad approach to representing these languages, although the section of PL needs to be memorized in order for Turkic languages to be indentifiable.
+
+> BRC: **LN/TU**
+
+Most language families in this solution can be represented in 5 characters. Siouan languages can be represented as **LN/SX**, Kwa languages as **LN/KW**, Kartvelian Languages as **LN/KT**.
