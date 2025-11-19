@@ -10,7 +10,7 @@ This identifier is specifically for the paper "Vowel Harmony and Disharmony in T
 
 ## 0.1.1 Domains and Subdomains
 
-The first two letters of the call number is the [domain](https://github.com/Mase3206/bitterroot/wiki/Domain) which signifies the general research area of the work - in this case we have **LN**, which is for works of Linguistics or Language. Domains can also have [subdomains](https://github.com/Mase3206/bitterroot/wiki/Subdomain), particularly when the nature of the domain varies greatly depending on geographic area or changes in a gradient fashion. Subdomains are commonly featured in fields like Anthropology (**AT**), Literature (**LT**), Language/Linguistics (**LN**), and Music (**MU**). In our example, **/TU** denotes "Turkic", thus works prefixed with **LN/TU** will highlight **Turkic Languages**.
+The first two letters of the call number is the [domain](https://github.com/Mase3206/bitterroot/wiki/Domain) which signifies the general research area of the work - in this case we have **LN**, which is for works of Linguistics or Language. Domains can also have [subdomains](https://github.com/Mase3206/bitterroot/wiki/Subdomain), particularly when the nature of the domain varies greatly depending on geographic area or changes in a gradient fashion. You can think of the domain and subdomain as the "root" of the call number (haha). Subdomains are commonly featured in fields like Anthropology (**AT**), Literature (**LT**), Language/Linguistics (**LN**), and Music (**MU**). In our example, **/TU** denotes "Turkic", thus works prefixed with **LN/TU** will highlight **Turkic Languages**.
 
 Although 5 characters may not seem optimal for describing this, let's look at alternate approaches to describing this relatively broad category.
 
@@ -30,4 +30,16 @@ This is overall not a bad approach to representing these languages, although the
 
 > BRC: **LN/TU**
 
-Most language families in this solution can be represented in 5 characters. Siouan languages can be represented as **LN/SX**, Kwa languages as **LN/KW**, Kartvelian Languages as **LN/KT**.
+Most language families in this solution can be represented in 5 characters. Siouan languages can be represented as **LN/SX**, Kwa languages as **LN/KW**, Kartvelian Languages as **LN/KT**. Very little memorization is needed here, and works are organized directly by language family.
+
+## 0.1.2 Subject Codes
+
+The first whole number after the domain or subdomain is a [subject code](https://github.com/Mase3206/bitterroot/wiki/Subject_Code), which can identify a certain subject from a domain or subdomain. It's very possible that a call number in BRC can be made up of solely a domain and a subject code, though it's likely that this will be at the cost of specificity. We'll explore the two cases of subject codes in BRC, those with subdomains, and those without.
+
+### 0.1.2.1 Subject Codes with Subdomains
+
+A subject code with a subdomain, like the one in our example, is usually used to derive a single object from a subdomain. This usually means a single language or variety of something within the subdomain, or at other times a single topic. To refer to our example:
+
+> **LN/TU 838**
+
+Within LN/TU, 838 is the identifier for the Tuvan language.
