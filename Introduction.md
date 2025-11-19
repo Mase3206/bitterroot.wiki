@@ -4,7 +4,7 @@ The Bitterroot Classification System (BCS) is a library classification system wh
 
 Bitterroot is very good at defining hyper-specific research in a relatively low amount of characters. Consider this example:
 
-> ### LN/TU 838.2.V7 H318
+> LN/TU 838.2.V7 H318
 
 This identifier is specifically for the paper "Vowel Harmony and Disharmony in Tuvan and Tofa" by K. David Harrison, a conference paper from 1999. There are a few components of this number, and we'll go through each part in detail, as well as detailing what features this identifier features in comparison to the Dewey and Library of Congress approaches.
 
