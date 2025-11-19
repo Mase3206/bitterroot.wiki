@@ -45,16 +45,37 @@ A subject code with a subdomain, like the one in our example, is usually used to
 Within LN/TU, 838 is the identifier for the Tuvan language. This is not arbitrary, it follows separations within the subdomain, in this case, "Siberian Turkic" falls alphabetically around 83% through the English Language in terms of lexicon - therefore, "Siberian Turkic" commences at **LN/TU 830**. Each entry following this is entered alphabetically, as so:
 
 > **830** Siberian Turkic.
-> |**831** - Chulym
-> |**832** - Dolgan
-> |**833** - Duha
-> |**834** - Fuyu Kyrgyz
+
+>> **831** - Chulym
+
+>> **832** - Dolgan
+
+>> **833** - Duha
+
+>> **834** - Fuyu Kyrgyz
 
 Closely related varieties, what might be called "dialects", are denoted by adding subsequent digits to the whole number.
 
-> |**838** - Tuvan
-> ||**8381** - Kyzyl Tuvan
-> ||**8382** - Tere-Xol Tuvan
-> ||**8383** - Todzhu Tuvan
-> |**839** - Western Yugur
-> |**840** - Xakas
+>> **838** - Tuvan
+
+>>> **8381** - Kyzyl Tuvan
+
+>>> **8382** - Tere-Xol Tuvan
+
+>>> **8383** - Todzhu Tuvan
+
+>> **839** - Western Yugur
+
+>> **840** - Xakas
+
+In larger and more studied language families like Indo-European, the numbers can become quite long.
+
+> **450** Germanic
+
+>> **4501** West Germanic
+
+>>> ***45011** English
+
+>>>> **450111** American English
+
+This can begin to fail the goal of using small amounts of characters, but prioritizes varieties which haven't been studied yet. It also unfortunately has the bias of preferring smaller language families. This is a fallback of BRC.
