@@ -24,7 +24,7 @@ Overall, this approach is disorganized and doesn't reflect the research done on 
 
 > LCC: **PL21-PL396**
 
-In Library of Congress Classification, this is done in 4-5 characters, depending on the language. "P" denotes language, and "PL" denotes languages of Asia, Africa, and Oceania. This does mean that LCC suffers a similar specificity issue to Dewey, but this is not as consequential for length, as most LCC call numbers tend not to exceed 6 characters. These numbers are typically grouped together as well, eliminating that issue which Dewey carried.
+In Library of Congress Classification, this is done in 4-5 characters, depending on the language. "P" denotes language, and "PL" denotes languages of Asia, Africa, and Oceania. This does mean that LCC suffers a similar specificity issue to Dewey, but this is not as consequential for length, as most LCC call numbers tend not to exceed 6 characters. These numbers are typically grouped together as well, eliminating that issue which Dewey carried. However,other language families take up a large amount of PL as well, and one must distinguish works of Turkic languages from these other families, such as Japanese (PL501-PL889), Chinese (PL1001-PL3208) and Dravidian (PL4601-4797)
 
 This is overall not a bad approach to representing these languages, although the section of PL needs to be memorized in order for Turkic languages to be indentifiable.
 
@@ -42,4 +42,19 @@ A subject code with a subdomain, like the one in our example, is usually used to
 
 > **LN/TU 838**
 
-Within LN/TU, 838 is the identifier for the Tuvan language.
+Within LN/TU, 838 is the identifier for the Tuvan language. This is not arbitrary, it follows separations within the subdomain, in this case, "Siberian Turkic" falls alphabetically around 83% through the English Language in terms of lexicon - therefore, "Siberian Turkic" commences at **LN/TU 830**. Each entry following this is entered alphabetically, as so:
+
+> **830** Siberian Turkic.
+> |**831** - Chulym
+> |**832** - Dolgan
+> |**833** - Duha
+> |**834** - Fuyu Kyrgyz
+
+Closely related varieties, what might be called "dialects", are denoted by adding subsequent digits to the whole number.
+
+> |**838** - Tuvan
+> ||**8381** - Kyzyl Tuvan
+> ||**8382** - Tere-Xol Tuvan
+> ||**8383** - Todzhu Tuvan
+> |**839** - Western Yugur
+> |**840** - Xakas
