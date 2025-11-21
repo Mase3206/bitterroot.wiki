@@ -77,6 +77,7 @@ In larger and more studied language families like Indo-European, the numbers can
 >>> **45011** English
 
 >>>> **450111** American English
+
 ...
 
 >>> **45012** High German
@@ -112,3 +113,15 @@ This code references the Thesis "Case, Referentiality and Phrase Structure" by B
 ...
 
 >>**LN 507** - Referentiality
+
+These numbers are in fact ordinal by nature.
+
+>**LN 6xx** - Pragmatics
+
+>**LN 7xx** - Sociolinguistics
+
+>**LN 8xx** - Historical Linguistics
+
+>**LN 9xx** - Documentation / Revitalization
+
+>**LN 10xx** - Lexicography
