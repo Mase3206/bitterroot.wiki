@@ -91,4 +91,24 @@ A subject code without a subdomain acts a little differently, and acts more like
 
 > **LN 507 O99**
 
-This code references the Thesis "Case, Referentiality and Phrase Structure" by Balkız Öztürk, submitted to Harvard University in 2004.
+This code references the Thesis "Case, Referentiality and Phrase Structure" by Balkız Öztürk, submitted to Harvard University in 2004. The domain, LN, once again references Language/Linguistics, but with the abscence of a subdomain, "507" refers to a specific subject within linguistics. The "5" at the beginning denotes a field of research within Linguistics. Here is a sample table.
+
+>**LN 1xx** - General Studies / Theory
+
+>**LN 2xx** - Phonetics / Phonology
+
+>**LN 3xx** - Morphology
+
+>**LN 4xx** - Syntax
+
+>**LN 5xx** - Semantics
+
+>>**LN 501** - General Semantics
+
+>>**LN 502** - Lexical Semantics
+
+>>**LN 503** - Compositional Semantics
+
+...
+
+>>**LN 507** - Referentiality
