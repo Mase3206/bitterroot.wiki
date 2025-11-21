@@ -6,7 +6,7 @@ Bitterroot is very good at defining hyper-specific research in a relatively low 
 
 > **LN/TU 838.2.V7 H318**
 
-This identifier is specifically for the paper "Vowel Harmony and Disharmony in Tuvan and Tofa" by K. David Harrison, a linguistics conference paper from 1999. There are a few components of this number, and we'll go through each part in detail, as well as detailing what features this identifier features in comparison to the Dewey and Library of Congress approaches.
+This call number references the paper "Vowel Harmony and Disharmony in Tuvan and Tofa" by K. David Harrison, a linguistics conference paper from 1999. There are a few components of this number, and we'll go through each part in detail, as well as detailing what features this identifier features in comparison to the Dewey and Library of Congress approaches.
 
 ## 0.1.1 Domains and Subdomains
 
@@ -74,8 +74,21 @@ In larger and more studied language families like Indo-European, the numbers can
 
 >> **4501** West Germanic
 
->>> ***45011** English
+>>> **45011** English
 
 >>>> **450111** American English
+...
 
-This can begin to fail the goal of using small amounts of characters, but prioritizes varieties which haven't been studied yet. It also unfortunately has the bias of preferring smaller language families. This is a fallback of BRC.
+>>> **45012** High German
+
+This can begin to fail the goal of using small amounts of characters, but prioritizes varieties which haven't been studied yet. It also unfortunately has the bias of preferring smaller language families. This is a fallback of BRC, and is a point of address for the future.
+
+Also of note is that these codes are organized **decimally**, meaning that there is an implied decimal point before they commence. Although in ordinal fashion, 91 would come before 187 or 5237, but in this case, the order would be **187**, **5237** and then **91**.
+
+### 0.1.2.2 Subject Codes without Subdomains
+
+A subject code without a subdomain acts a little differently, and acts more like an identifier for a field of research rather than of an individual element of a gradient. For example:
+
+> **LN 507 O99**
+
+This code references the Thesis "Case, Referentiality and Phrase Structure" by Balkız Öztürk, submitted to Harvard University in 2004.
